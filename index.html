@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuimicApp - Inicio</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav>
+        <h1>⚛️ QuimicApp</h1>
+        <ul>
+            <li><a href="index.html" style="color: var(--accent)">Inicio</a></li>
+            <li><a href="search.html">Formulario</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+            <li><a href="about.html">Acerca de</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1 class="welcome-text">Bienvenido al Laboratorio</h1>
+        <p style="font-size: 1.2rem; color: #94a3b8;">Tu compañero digital para la química moderna.</p>
+        
+        <div class="mascot-container" onclick="saludar()">
+            <div class="mascot-img">
+                <img src="img/pochacco.png" alt="Pochacco Químico" onerror="this.src='https://placehold.co/150x150?text=No+Img'">
+            </div>
+            <div class="speech-bubble" id="globoTexto">
+                ¡Hola! Soy <b>Pochacco</b>. ¡Vamos a descubrir la química juntos!
+            </div>
+        </div>
+
+        <div style="margin-top: 80px;">
+            <a href="search.html" style="
+                background: var(--accent); 
+                color: var(--primary); 
+                padding: 15px 40px; 
+                border-radius: 30px; 
+                text-decoration: none; 
+                font-weight: bold;
+                box-shadow: 0 0 20px rgba(6, 182, 212, 0.4);">
+                Abrir Formulario Visual
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2023 QuimicApp Pro | Con la ayuda de Pochacco
+    </footer>
+
+    <script>
+        function saludar() {
+            const frases = [
+                "¡Guau! ¡El átomo es fascinante!",
+                "Recuerda: ¡La seguridad es lo primero en el laboratorio!",
+                "¿Sabías que yo también estoy hecho de elementos químicos?",
+                "¡Me encantan las mezclas y las reacciones!",
+                "¡Vamos a estudiar!"
+            ];
+            const random = Math.floor(Math.random() * frases.length);
+            document.getElementById('globoTexto').innerText = frases[random];
+        }
+    </script>
+</body>
+</html>
+<nav>
+    <h1>⚛️ QuimicApp</h1>
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="tabla.html">Tabla P.</a></li>
+        <li><a href="search.html">Formulario</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+        <li><a href="about.html">Acerca de</a></li>
+    </ul>
+</nav>

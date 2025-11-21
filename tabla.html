@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla Periódica Interactiva</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav>
+        <h1>⚛️ QuimicApp</h1>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="tabla.html" style="color: var(--accent)">Tabla P.</a></li>
+            <li><a href="search.html">Formulario</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+        </ul>
+    </nav>
+
+    <div class="container" style="max-width: 1200px;">
+        <h2>Tabla Periódica</h2>
+        <p style="margin-bottom: 20px; color: #94a3b8;">Haz clic en un elemento para ver sus datos.</p>
+
+        <div class="periodic-grid" id="periodicGrid">
+            </div>
+
+        <div class="element-info-panel" id="infoPanel" style="display: none;">
+            <div class="mascot-mini">
+                <img src="img/pochacco.png" alt="Pochacco" onerror="this.src='https://placehold.co/100x100?text=P'">
+            </div>
+            <div class="info-content">
+                <h3 id="elName">Nombre</h3>
+                <div class="info-grid">
+                    <div><small>Símbolo</small><br><strong id="elSymbol" style="font-size: 1.5rem; color: var(--accent);">H</strong></div>
+                    <div><small>Número Z</small><br><strong id="elNumber">1</strong></div>
+                    <div><small>Masa</small><br><strong id="elMass">1.008</strong></div>
+                    <div><small>Tipo</small><br><strong id="elType">No Metal</strong></div>
+                </div>
+                <p id="elDesc" style="margin-top: 10px; font-style: italic; color: #cbd5e1;">Descripción...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/tabla.js"></script>
+</body>
+</html>
