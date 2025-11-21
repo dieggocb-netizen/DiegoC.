@@ -1,0 +1,361 @@
+:root {
+    --primary: #0f172a;
+    --secondary: #1e293b;
+    --accent: #06b6d4;
+    --text: #f1f5f9;
+    --glass: rgba(255, 255, 255, 0.05);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--primary);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- NAVEGACIÓN --- */
+nav {
+    background: var(--secondary);
+    padding: 1rem 2rem;
+    /* CLAVE: Asegura que el título y la lista estén lado a lado */
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav h1 {
+    font-size: 1.5rem;
+    background: linear-gradient(to right, #06b6d4, #3b82f6);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+nav ul {
+    /* CLAVE: Hace que los elementos de la lista sean horizontales */
+    display: flex; 
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+/* --- CONTENEDOR GLOBAL --- */
+.container {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 20px;
+    flex: 1;
+    text-align: center;
+    width: 100%;
+}
+
+/* --- ESTILOS DE INICIO (mascota) --- */
+.welcome-text {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    opacity: 0;
+    animation: fadeInUp 1.5s forwards;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Mascota Pochacco (Grande) */
+.mascot-container {
+    margin-top: 60px;
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.mascot-img {
+    width: 160px;
+    height: 160px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 4px solid var(--accent);
+    box-shadow: 0 0 25px rgba(6, 182, 212, 0.4);
+    animation: float 3s ease-in-out infinite;
+    transition: transform 0.3s;
+    overflow: hidden; 
+}
+
+.mascot-img img {
+    width: 85%;
+    height: auto;
+    object-fit: contain;
+}
+
+.mascot-img:hover {
+    transform: scale(1.1);
+}
+
+.speech-bubble {
+    position: absolute;
+    top: -70px;
+    right: -130px;
+    background: white;
+    color: var(--primary);
+    padding: 15px;
+    border-radius: 15px;
+    font-weight: bold;
+    width: 220px;
+    opacity: 0;
+    animation: popIn 0.8s 1s forwards;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    z-index: 10;
+}
+
+.speech-bubble::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 20px;
+    border-width: 10px;
+    border-style: solid;
+    border-color: white transparent transparent transparent;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes popIn {
+    to { opacity: 1; }
+}
+
+/* --- FORMULARIO Y TARJETAS --- */
+.search-box {
+    width: 100%;
+    max-width: 600px;
+    padding: 15px 25px;
+    border-radius: 30px;
+    border: none;
+    background: var(--secondary);
+    color: white;
+    font-size: 1.1rem;
+    outline: 2px solid transparent;
+    transition: outline 0.3s;
+    margin-bottom: 30px;
+}
+
+.search-box:focus {
+    outline: 2px solid var(--accent);
+}
+
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    padding-bottom: 40px;
+}
+
+.card {
+    background: var(--secondary);
+    padding: 20px;
+    border-radius: 16px;
+    text-align: left;
+    border: 1px solid rgba(255,255,255,0.05);
+    transition: transform 0.2s, border-color 0.2s;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+.card-image {
+    width: 100%;
+    height: 160px;
+    object-fit: cover; 
+    border-radius: 12px;
+    margin-top: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: #0f172a;
+}
+
+.formula-text {
+    font-family: 'Courier New', monospace;
+    font-size: 1.4rem;
+    color: var(--accent);
+    margin: 15px 0;
+    font-weight: bold;
+    letter-spacing: 1px;
+    background: rgba(0,0,0,0.2);
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.badge {
+    background: rgba(6, 182, 212, 0.2);
+    color: var(--accent);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    align-self: flex-start;
+}
+
+/* --- TABLA PERIÓDICA (FULL GRID) --- */
+.periodic-grid {
+    display: grid;
+    grid-template-columns: repeat(18, 1fr); /* 18 Columnas exactas */
+    grid-template-rows: repeat(9, 1fr); /* 7 Filas + 2 para el bloque f */
+    gap: 6px;
+    margin-top: 20px;
+    overflow-x: auto;
+    padding-bottom: 20px;
+}
+
+.element-cell {
+    aspect-ratio: 1/1;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    position: relative;
+    min-width: 35px; /* Ajuste para que quepan todos */
+}
+
+.element-cell:hover {
+    transform: scale(1.3);
+    z-index: 10;
+    box-shadow: 0 0 15px var(--accent);
+    border-color: var(--accent);
+    background: var(--secondary);
+}
+
+.atomic-number {
+    font-size: 0.6rem;
+    position: absolute;
+    top: 2px;
+    left: 3px;
+    color: #94a3b8;
+}
+
+.symbol {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #f1f5f9;
+}
+
+/* Colores de las Categorías de Elementos */
+.no-metal { border-top: 3px solid #a855f7; }
+.noble { border-top: 3px solid #3b82f6; }
+.alcalino { border-top: 3px solid #ef4444; }
+.alcalino-terreo { border-top: 3px solid #f97316; }
+.metaloide { border-top: 3px solid #22c55e; }
+.halogeno { border-top: 3px solid #eab308; }
+.transicion { border-top: 3px solid #64748b; }
+.metal-post { border-top: 3px solid #0093E9; }
+.lantanido { border-top: 3px solid #ff7597; }
+.actinido { border-top: 3px solid #b32d66; }
+.desconocido { border-top: 3px solid #1e293b; }
+
+/* Placeholder para la tabla (las celdas La-Lu y Ac-Lr) */
+.lantanido-placeholder, .actinido-placeholder {
+    font-size: 0.7rem;
+    color: var(--accent);
+    cursor: default;
+    background: var(--secondary);
+    border: 1px dashed #64748b;
+    border-radius: 6px;
+}
+
+/* Panel de Info Tabla (Abajo de Pochacco) */
+.element-info-panel {
+    background: var(--secondary);
+    border: 1px solid var(--accent);
+    border-radius: 20px;
+    padding: 20px;
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.element-info-panel.fade-in {
+    animation: fadeInUp 0.5s forwards;
+}
+
+.mascot-mini img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 3px solid var(--accent);
+    object-fit: contain;
+    background: white;
+}
+
+.info-content {
+    flex: 1;
+    text-align: left;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    background: rgba(0,0,0,0.2);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.info-box small {
+    color: #94a3b8;
+    display: block;
+}
+
+.info-box strong {
+    color: var(--accent);
+}
+
+/* --- FOOTER --- */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+    font-size: 0.9rem;
+    border-top: 1px solid var(--secondary);
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "titulo": "Ley de los Gases Ideales",
+    "formula": "PV = nRT",
+    "categoria": "Gases",
+    "descripcion": "Ecuación de estado del gas ideal, un gas hipotético formado por partículas puntuales.",
+    "imagen": "https://placehold.co/400x250/1e293b/06b6d4?text=Gases+Ideales"
+  },
+  {
+    "id": 2,
+    "titulo": "Molaridad",
+    "formula": "M = n / V",
+    "categoria": "Soluciones",
+    "descripcion": "Concentración de una solución expresada en moles de soluto por litro de solución.",
+    "imagen": "https://placehold.co/400x250/1e293b/06b6d4?text=Molaridad"
+  },
+  {
+    "id": 3,
+    "titulo": "Ley de Boyle",
+    "formula": "P₁V₁ = P₂V₂",
+    "categoria": "Gases",
+    "descripcion": "A temperatura constante, el volumen de una masa fija de gas es inversamente proporcional a la presión.",
+    "imagen": "https://placehold.co/400x250/1e293b/06b6d4?text=Ley+de+Boyle"
+  },
+  {
+    "id": 4,
+    "titulo": "pH (Potencial de Hidrógeno)",
+    "formula": "pH = -log[H⁺]",
+    "categoria": "Ácidos y Bases",
+    "descripcion": "Indica la concentración de iones de hidrógeno presentes en determinadas disoluciones.",
+    "imagen": "https://placehold.co/400x250/1e293b/06b6d4?text=Escala+pH"
+  },
+  {
+    "id": 5,
+    "titulo": "Densidad",
+    "formula": "ρ = m / v",
+    "categoria": "Propiedades",
+    "descripcion": "Relación entre la masa y el volumen de una sustancia.",
+    "imagen": "https://placehold.co/400x250/1e293b/06b6d4?text=Densidad"
+  },
+  {
+    "id": 6,
+    "titulo": "Energía de Gibbs",
+    "formula": "ΔG = ΔH - TΔS",
+    "categoria": "Termodinámica",
+    "descripcion": "Determina si una reacción es espontánea (ΔG < 0) o no.",
+    "imagen": "https://placehold.co/400x250/1e293b/06b6d4?text=Energia+Gibbs"
+  },
+  {
+    "id": 7,
+    "titulo": "Ley de Charles",
+    "formula": "V₁/T₁ = V₂/T₂",
+    "categoria": "Gases",
+    "descripcion": "A presión constante, el volumen es directamente proporcional a la temperatura absoluta.",
+    "imagen": "https://placehold.co/400x250/1e293b/06b6d4?text=Ley+de+Charles"
+  },
+  {
+    "id": 8,
+    "titulo": "Número de Avogadro",
+    "formula": "6.022 × 10²³ mol⁻¹",
+    "categoria": "Estequiometría",
+    "descripcion": "Número de partículas constituyentes que se encuentran en un mol de sustancia.",
+    "imagen": "https://placehold.co/400x250/1e293b/06b6d4?text=Avogadro"
+  },
+  {
+    "id": 9,
+    "titulo": "Alcanos (Fórmula General)",
+    "formula": "CₙH₂ₙ₊₂",
+    "categoria": "Orgánica",
+    "descripcion": "Hidrocarburos saturados, formados únicamente por carbono e hidrógeno con enlaces simples.",
+    "imagen": "https://placehold.co/400x250/1e293b/06b6d4?text=Alcanos"
+  },
+  {
+    "id": 10,
+    "titulo": "Ley de Ohm (Electroquímica)",
+    "formula": "V = I × R",
+    "categoria": "Electroquímica",
+    "descripcion": "Relación entre tensión, corriente y resistencia, aplicable a celdas electrolíticas.",
+    "imagen": "https://placehold.co/400x250/1e293b/06b6d4?text=Electroquimica"
+  },
+  {
+    "id": 11,
+    "titulo": "Dilución",
+    "formula": "C₁V₁ = C₂V₂",
+    "categoria": "Soluciones",
+    "descripcion": "Procedimiento para preparar una solución menos concentrada a partir de una más concentrada.",
+    "imagen": "https://placehold.co/400x250/1e293b/06b6d4?text=Dilucion"
+  },
+  {
+    "id": 12,
+    "titulo": "Calor Específico",
+    "formula": "q = m × c × ΔT",
+    "categoria": "Termodinámica",
+    "descripcion": "Energía necesaria para elevar la temperatura de una masa determinada.",
+    "imagen": "https://placehold.co/400x250/1e293b/06b6d4?text=Calor+Especifico"
+  },
+  {
+    "id": 13,
+    "titulo": "Constante de Equilibrio",
+    "formula": "Kc = [Productos] / [Reactivos]",
+    "categoria": "Equilibrio",
+    "descripcion": "Valor que relaciona las concentraciones al alcanzar el equilibrio químico.",
+    "imagen": "https://placehold.co/400x250/1e293b/06b6d4?text=Equilibrio+Quimico"
+  },
+  {
+    "id": 14,
+    "titulo": "Alquenos",
+    "formula": "CₙH₂ₙ",
+    "categoria": "Orgánica",
+    "descripcion": "Hidrocarburos insaturados que tienen uno o varios dobles enlaces carbono-carbono.",
+    "imagen": "https://placehold.co/400x250/1e293b/06b6d4?text=Alquenos"
+  },
+  {
+    "id": 15,
+    "titulo": "Ley de Lavoisier",
+    "formula": "Σ m(reactivos) = Σ m(productos)",
+    "categoria": "Leyes Ponderales",
+    "descripcion": "La materia no se crea ni se destruye, solo se transforma.",
+    "imagen": "https://placehold.co/400x250/1e293b/06b6d4?text=Conservacion+Masa"
+  }
+]
